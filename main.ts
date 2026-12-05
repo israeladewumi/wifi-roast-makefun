@@ -3,7 +3,7 @@ import { join } from "node:path";
 
 // A one-line roast of a Wi-Fi connection that only fails on calls.
 const entryParts = [
-  "My Wi-Fi works fine all day ",
+  "My Wi-Fi has full bars everywhere except on a call, ",
   "and dies the moment a call starts.",
 ];
 const entry = entryParts.join("");
