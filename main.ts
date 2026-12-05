@@ -4,7 +4,7 @@ import { join } from "node:path";
 // A one-line roast of a Wi-Fi connection that only fails on calls.
 const entryParts = [
   "My Wi-Fi has full bars everywhere except on a call, ",
-  "and dies the moment a call starts.",
+  "when 'can you see my screen?' turns five bars into a memorial.",
 ];
 const entry = entryParts.join("");
 
